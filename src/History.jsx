@@ -113,6 +113,8 @@ const [editData,setEditData] = useState({
 
 
   return (
+
+    <div className="page-container">
     <div><div><h1 className='text-center mt-5 mb-5'>HISTORY OF ALL FAMILIES</h1></div>
     <h3 className='text-center mb-4'>
   Total Fund Collected: ₹{fundAmount}
@@ -185,6 +187,9 @@ const [editData,setEditData] = useState({
 </div>
 
     </div>
+  </div>
+
+    
   )
 }
 

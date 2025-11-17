@@ -3,9 +3,9 @@ import './App.css'
 import Head from './Head'
 import Home from './Home'
 import Add from './Add'
-import Foot from '../Foot'
 import History from './History'
 import Expense from './Expense'
+import Foots from './Foots'
 
 function App() {
 
@@ -19,7 +19,7 @@ function App() {
   <Route path='/History' element={<History />} />
   <Route path='/Expense' element={<Expense />} />
 </Routes>
-      <Foot />
+      <Foots />
     </>
   )
 }

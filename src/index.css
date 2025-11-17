@@ -1,0 +1,41 @@
+.one{
+    position: relative;
+    height: 100vh;
+    background-image: url("./asset/pexels-egor-kunovsky-1199972-2307196.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}
+.overlay-box{
+    position: absolute;
+    width: 700px;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.562);
+    box-shadow: 0 4px 12px rgba(0, 0, 0);
+    padding: 40px;
+}
+.two{
+    height: 85vh;
+}
+.three{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.four{
+    position: relative;
+    height: 70vh;
+    background-image: url("./asset/pexels-pok-rie-33563-1234835.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+}

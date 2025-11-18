@@ -15,15 +15,15 @@ export const updateCommunity = (id,reqBody) => {
     return axiosConfig("Put", `${BaseUrl}/community/${id}`, reqBody)
 }
 export const createExpense = (reqBody) => {
-    return axiosConfig("Post", `${expenseUrl}/expenses`, reqBody)
+    return axiosConfig("Post", `${BaseUrl}/expenses`, reqBody)
 }
 export const getExpense = () => {
-    return axiosConfig("Get", `${expenseUrl}/expenses`, "")
+    return axiosConfig("Get", `${BaseUrl}/expenses`, "")
 }
 export const deleteExpense = (id) => {
-    return axiosConfig("Delete", `${expenseUrl}/expenses/${id}`, {})
+    return axiosConfig("Delete", `${BaseUrl}/expenses/${id}`, {})
 }
 
 export const updateExpense = (id, reqBody) => {
-    return axiosConfig("Put", `${expenseUrl}/expenses/${id}`, reqBody)
+    return axiosConfig("Put", `${BaseUrl}/expenses/${id}`, reqBody)
 }

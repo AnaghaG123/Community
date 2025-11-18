@@ -1,3 +1,2 @@
-export const BaseUrl = "http://localhost:3000"
+export const BaseUrl = "https://communityserver-6xvq.onrender.com"
 
-export const expenseUrl = "http://localhost:3000"

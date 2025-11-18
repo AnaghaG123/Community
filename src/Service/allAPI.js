@@ -1,5 +1,5 @@
 import axiosConfig from "./axiosConfig";
-import { BaseUrl, expenseUrl } from "./baseURL";
+import { BaseUrl} from "./baseURL";
 
 export const createCommunity = async (reqBody) => {
     return axiosConfig('Post',`${BaseUrl}/community`,reqBody)

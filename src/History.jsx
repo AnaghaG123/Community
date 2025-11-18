@@ -125,7 +125,15 @@ const [editData,setEditData] = useState({
 </h3>
 
 <h2 className='text-center mb-5 text-success'>
-  Available Balance: ₹{fundAmount - expenseMoney}
+  {fundAmount - expenseMoney >= 0 ? (
+  <h2 className='text-center mb-5 text-success'>
+    Available Balance: ₹{fundAmount - expenseMoney}
+  </h2>
+) : (
+  <h2 className='text-center mb-5 text-warning'>
+    Deficit: ₹{Math.abs(fundAmount - expenseMoney)} — covered by community support or pending Funds
+  </h2>
+)}
 </h2>
 
 
